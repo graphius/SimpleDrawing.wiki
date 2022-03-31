@@ -4,7 +4,7 @@ This is a simple whiteboard style drawing program written using P5.js (https://p
 
 released under GNU license.
 
-## Alpha
+## SimpleDrawing Alpha 
 
 ## current features:
 * Load images by dragging png, jpg files to drawing window
